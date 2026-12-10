@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Christopher Bagas Laiputra — Data Engineer &amp; Analyst</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-low": "#131315",
+            "on-tertiary-fixed-variant": "#4b546d",
+            "on-secondary": "#202023",
+            "tertiary-fixed": "#ced6f5",
+            "on-tertiary": "#4a536c",
+            "surface-variant": "#252628",
+            "tertiary-dim": "#c0c9e6",
+            "on-primary-fixed": "#3f3e47",
+            "primary-dim": "#bab7c2",
+            "on-primary-container": "#d1cfda",
+            "error": "#ec7c8a",
+            "surface-bright": "#2b2c2f",
+            "primary-fixed-dim": "#d6d3de",
+            "surface-tint": "#c8c5d0",
+            "on-background": "#e7e5e8",
+            "tertiary-fixed-dim": "#c0c9e6",
+            "on-surface-variant": "#acaaae",
+            "background": "#0e0e0f",
+            "on-tertiary-container": "#424a63",
+            "surface-container-highest": "#252628",
+            "on-surface": "#e7e5e8",
+            "on-primary-fixed-variant": "#5b5a64",
+            "outline-variant": "#48484b",
+            "error-container": "#7f2737",
+            "inverse-surface": "#fcf8f9",
+            "surface-dim": "#0e0e0f",
+            "secondary": "#9f9da1",
+            "on-error": "#490013",
+            "tertiary-container": "#ced6f5",
+            "primary-container": "#46464f",
+            "surface": "#0e0e0f",
+            "secondary-container": "#3c3b3f",
+            "on-secondary-fixed-variant": "#5c5b5f",
+            "on-secondary-fixed": "#403f43",
+            "primary-fixed": "#e4e1ec",
+            "tertiary": "#dee5ff",
+            "on-tertiary-fixed": "#2f384f",
+            "secondary-fixed-dim": "#d6d3d8",
+            "on-error-container": "#ff97a3",
+            "secondary-dim": "#9f9da1",
+            "primary": "#c8c5d0",
+            "inverse-primary": "#5f5e67",
+            "error-dim": "#b95463",
+            "surface-container-lowest": "#000000",
+            "secondary-fixed": "#e5e1e6",
+            "inverse-on-surface": "#565556",
+            "surface-container": "#19191b",
+            "on-secondary-container": "#c1bec3",
+            "outline": "#767578",
+            "surface-container-high": "#1f1f22",
+            "on-primary": "#403f48"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "Geist"
+            ],
+            "display": [
+              "Geist"
+            ],
+            "body": [
+              "Geist"
+            ],
+            "label": [
+              "JetBrains Mono"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body antialiased selection:bg-tertiary-container selection:text-on-tertiary-container">
+<!-- 1. Sticky Minimal Header (TopAppBar) -->
+<header class="sticky top-0 w-full z-50 bg-background/90 backdrop-blur-md">
+<div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+<a class="flex items-center gap-2 text-lg font-headline font-bold tracking-tight text-on-surface hover:text-tertiary transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-tertiary text-xl" data-icon="terminal">terminal</span>
+<span>Bagas</span>
+</a>
+<nav class="hidden md:flex items-center gap-6 text-sm">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-200" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-200" href="#experience">Experience</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-200" href="#projects">Projects</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-200" href="#education">Education</a>
+</nav>
+<div class="flex items-center gap-3">
+<button aria-label="Toggle theme" class="p-2 rounded-lg border border-outline-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all duration-150 active:scale-95 flex items-center justify-center" id="theme-toggle" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="light_mode">light_mode</span>
+</button>
+<a class="px-3.5 py-1.5 rounded-lg bg-surface-container border border-outline-variant text-sm font-medium text-tertiary hover:text-on-surface hover:bg-surface-container-high transition-all duration-150 active:scale-95" href="#contact">
+          Contact
+        </a>
+</div>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-6">
+<!-- 2. Hero Section -->
+<section class="relative pt-14 pb-20 md:pt-20 md:pb-24">
+<!-- Faint accent glow behind hero -->
+<div class="pointer-events-none absolute -top-6 left-1/2 -translate-x-1/2 w-80 h-80 rounded-full bg-tertiary-container/10 blur-3xl"></div>
+<div class="relative flex flex-col items-start gap-6">
+<img class="w-20 h-20 rounded-full object-cover border border-outline-variant" data-alt="A clean, modern editorial portrait of a young Indonesian male data engineer in his mid-20s, wearing a minimalist dark charcoal crewneck sweater against a soft, near-black studio backdrop. Subtle cool indigo rim lighting highlights his silhouette, creating a focused, confident, and approachable expression. High-contrast minimalist photography matching a sleek dark-mode developer portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9K8uJoVelfuHypXjg99wPUemSz8RlVrXcrP3vODg0Uzm_UTWIbLKxHzfNzK_WSSYbwTOcingNRzzSGs1lYugkxgI1I1A8PrYL-GwnJimyMrjPk0pK2hq2ISXPhPGJd8CFC6i-nhH-6wDqsFdnqvKAuIau_4Ly1hFU4EnyOYn74EZ4kzQGQ4Cf2KkVv9skkSsXqZrSMfoCAF9nHh_S8vghWUoF0TDWCuJaYaBxTXBE-zvGerWDryTTkr7BiE3lly4"/>
+<div class="space-y-3">
+<p class="font-label text-xs text-tertiary tracking-wide">Bogor, Indonesia</p>
+<h1 class="font-headline text-3xl sm:text-4xl font-bold tracking-tight text-on-surface">
+            Christopher Bagas Laiputra
+          </h1>
+<h2 class="font-headline text-xl sm:text-2xl font-medium text-on-surface-variant">
+            Data Engineer &amp; Analyst
+          </h2>
+<p class="text-base text-on-surface-variant max-w-xl leading-relaxed">
+            Building automated data pipelines, scalable ETL architectures, and decision-ready analytics systems.
+          </p>
+</div>
+<div class="flex flex-wrap items-center gap-3 pt-1">
+<a class="px-5 py-2.5 rounded-lg bg-tertiary-container text-on-tertiary-container font-medium text-sm hover:opacity-90 transition-all duration-150 active:scale-95 inline-flex items-center gap-2" href="#contact">
+<span>Get in touch</span>
+<span class="material-symbols-outlined text-base" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="px-5 py-2.5 rounded-lg border border-outline-variant bg-surface-container-low text-on-surface font-medium text-sm hover:bg-surface-container transition-all duration-150 active:scale-95 inline-flex items-center gap-2" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+<path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd"></path>
+</svg>
+<span>GitHub</span>
+</a>
+</div>
+<!-- 3 Stat Tiles -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full pt-6">
+<div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant hover:border-outline transition-colors duration-200">
+<p class="font-headline text-2xl font-bold text-tertiary">96.7%</p>
+<p class="text-xs text-on-surface-variant mt-1">faster pricing pipeline</p>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant hover:border-outline transition-colors duration-200">
+<p class="font-headline text-2xl font-bold text-tertiary">13</p>
+<p class="text-xs text-on-surface-variant mt-1">retail channels automated</p>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low border border-outline-variant hover:border-outline transition-colors duration-200">
+<p class="font-headline text-2xl font-bold text-tertiary">680 hrs</p>
+<p class="text-xs text-on-surface-variant mt-1">of manual work removed</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. About Section -->
+<section class="py-16 border-t border-outline-variant" id="about">
+<div class="space-y-8">
+<div class="space-y-3">
+<h2 class="font-headline text-2xl font-semibold tracking-tight text-on-surface">About</h2>
+<p class="text-sm sm:text-base text-on-surface-variant leading-relaxed max-w-2xl">
+            I'm a Data Engineer &amp; Analyst based in Bogor, Indonesia, focused on turning fragmented operational data into reliable, automated pipelines and clear business insights. I enjoy designing lean ETL workflows, optimizing SQL queries, and building self-service analytics that save teams hundreds of hours.
+          </p>
+</div>
+<!-- Grouped Skill Chips -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="space-y-2.5">
+<h3 class="font-label text-xs text-on-surface-variant">Programming</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Python</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">SQL</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Bash</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Apps Script</span>
+</div>
+</div>
+<div class="space-y-2.5">
+<h3 class="font-label text-xs text-on-surface-variant">Data Engineering</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Apache Airflow</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">dbt</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">PostgreSQL</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">BigQuery</span>
+</div>
+</div>
+<div class="space-y-2.5">
+<h3 class="font-label text-xs text-on-surface-variant">Analytics &amp; BI</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Looker Studio</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Power BI</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Pandas</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Tableau</span>
+</div>
+</div>
+<div class="space-y-2.5">
+<h3 class="font-label text-xs text-on-surface-variant">Cloud &amp; DevOps</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Google Cloud</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Docker</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">GitHub Actions</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container border border-outline-variant font-label text-xs text-on-surface">Linux</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Experience Section -->
+<section class="py-16 border-t border-outline-variant" id="experience">
+<h2 class="font-headline text-2xl font-semibold tracking-tight text-on-surface mb-8">Experience</h2>
+<div class="relative border-l border-outline-variant pl-6 space-y-10 ml-2">
+<!-- Role 1 -->
+<div class="relative">
+<span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-tertiary ring-4 ring-background"></span>
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+<div>
+<h3 class="font-headline text-base font-semibold text-on-surface">Data Engineer</h3>
+<p class="text-sm text-tertiary">PT Retail Nusantara</p>
+</div>
+<span class="font-label text-xs text-on-surface-variant">Jan 2024 — Present</span>
+</div>
+<ul class="space-y-1.5 text-sm text-on-surface-variant list-disc list-inside">
+<li>Redesigned the daily pricing pipeline in Python and BigQuery, cutting runtime by 96.7%.</li>
+<li>Automated data ingestion across 13 retail channels with scheduled Airflow DAGs.</li>
+<li>Eliminated 680 hours of manual spreadsheet reconciliation per year through dbt models.</li>
+</ul>
+</div>
+<!-- Role 2 -->
+<div class="relative">
+<span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-outline-variant ring-4 ring-background"></span>
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+<div>
+<h3 class="font-headline text-base font-semibold text-on-surface">Data Analyst</h3>
+<p class="text-sm text-on-surface-variant">Karya Digital Analytics</p>
+</div>
+<span class="font-label text-xs text-on-surface-variant">Jun 2022 — Dec 2023</span>
+</div>
+<ul class="space-y-1.5 text-sm text-on-surface-variant list-disc list-inside">
+<li>Built executive Looker Studio and Power BI dashboards tracking retention and cohort LTV.</li>
+<li>Standardized KPI definitions in SQL, reducing ad-hoc reporting requests by 45%.</li>
+<li>Partnered with product teams to run A/B experiment analyses on checkout flows.</li>
+</ul>
+</div>
+<!-- Role 3 -->
+<div class="relative">
+<span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-outline-variant ring-4 ring-background"></span>
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+<div>
+<h3 class="font-headline text-base font-semibold text-on-surface">Data Engineering Intern</h3>
+<p class="text-sm text-on-surface-variant">NusaTech Solutions</p>
+</div>
+<span class="font-label text-xs text-on-surface-variant">Jan 2022 — May 2022</span>
+</div>
+<ul class="space-y-1.5 text-sm text-on-surface-variant list-disc list-inside">
+<li>Developed Python ETL scripts to clean and load daily transaction logs into PostgreSQL.</li>
+<li>Containerized batch processing jobs with Docker for consistent staging deployments.</li>
+<li>Documented table schemas and data lineage for the core analytics warehouse.</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- 5. Projects Section -->
+<section class="py-16 border-t border-outline-variant" id="projects">
+<h2 class="font-headline text-2xl font-semibold tracking-tight text-on-surface mb-8">Projects</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Project 1 -->
+<article class="p-5 rounded-xl bg-surface-container-low border border-outline-variant hover:border-outline hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between gap-5">
+<div class="space-y-3">
+<h3 class="font-headline text-lg font-semibold text-on-surface">Omnichannel Retail ETL</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+              Automated ingestion and transformation pipeline unifying sales, inventory, and pricing data from 13 retail marketplaces.
+            </p>
+<ul class="space-y-1 text-xs text-on-surface-variant list-disc list-inside">
+<li>96.7% faster daily pricing refresh</li>
+<li>Incremental dbt models with automated schema tests</li>
+<li>Slack alerting on pipeline anomalies</li>
+</ul>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container border border-outline-variant font-label text-[11px] text-on-surface-variant">Python</span>
+<span class="px-2 py-0.5 rounded bg-surface-container border border-outline-variant font-label text-[11px] text-on-surface-variant">Airflow</span>
+<span class="px-2 py-0.5 rounded bg-surface-container border border-outline-variant font-label text-[11px] text-on-surface-variant">BigQuery</span>
+</div>
+</div>
+<div class="pt-3 border-t border-outline-variant flex items-center justify-between text-xs text-on-surface-variant">
+<div class="flex items-center gap-3 font-label">
+<span class="inline-flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+                Python
+              </span>
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="star">star</span>
+                24
+              </span>
+<span>updated 3 weeks ago</span>
+</div>
+<a class="text-tertiary hover:underline font-medium inline-flex items-center gap-1" href="https://github.com" rel="noopener noreferrer" target="_blank">
+              View code
+              <span class="material-symbols-outlined text-sm" data-icon="arrow_outward">arrow_outward</span>
+</a>
+</div>
+</article>
+<!-- Project 2 -->
+<article class="p-5 rounded-xl bg-surface-container-low border border-outline-variant hover:border-outline hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between gap-5">
+<div class="space-y-3">
+<h3 class="font-headline text-lg font-semibold text-on-surface">Warehouse Query Optimizer</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+              CLI tool and SQL linter that analyzes BigQuery execution plans, flags full-table scans, and suggests partitioning keys.
+            </p>
+<ul class="space-y-1 text-xs text-on-surface-variant list-disc list-inside">
+<li>Reduced monthly warehouse compute spend by 32%</li>
+<li>Automated PR checks via GitHub Actions</li>
+<li>Generates cost-impact summaries in Markdown</li>
+</ul>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded bg-surface-container border border-outline-variant font-label text-[11px] text-on-surface-variant">SQL</span>
+<span class="px-2 py-0.5 rounded bg-surface-container border border-outline-variant font-label text-[11px] text-on-surface-variant">dbt</span>
+<span class="px-2 py-0.5 rounded bg-surface-container border border-outline-variant font-label text-[11px] text-on-surface-variant">Docker</span>
+</div>
+</div>
+<div class="pt-3 border-t border-outline-variant flex items-center justify-between text-xs text-on-surface-variant">
+<div class="flex items-center gap-3 font-label">
+<span class="inline-flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+                Python
+              </span>
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="star">star</span>
+                18
+              </span>
+<span>updated 3 weeks ago</span>
+</div>
+<a class="text-tertiary hover:underline font-medium inline-flex items-center gap-1" href="https://github.com" rel="noopener noreferrer" target="_blank">
+              View code
+              <span class="material-symbols-outlined text-sm" data-icon="arrow_outward">arrow_outward</span>
+</a>
+</div>
+</article>
+</div>
+<div class="mt-6">
+<a class="inline-flex items-center gap-1.5 text-sm font-medium text-tertiary hover:underline" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span>More on GitHub</span>
+<span aria-hidden="true">→</span>
+</a>
+</div>
+</section>
+<!-- 6. Education Section -->
+<section class="py-16 border-t border-outline-variant" id="education">
+<h2 class="font-headline text-2xl font-semibold tracking-tight text-on-surface mb-8">Education</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="p-5 rounded-xl bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-2">
+<div>
+<h3 class="font-headline text-base font-semibold text-on-surface">Universitas Indonesia</h3>
+<p class="text-sm text-on-surface-variant mt-0.5">Bachelor of Science in Computer Science</p>
+</div>
+<span class="font-label text-xs text-on-surface-variant">2018 — 2022</span>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-2">
+<div>
+<h3 class="font-headline text-base font-semibold text-on-surface">Bangkit Academy</h3>
+<p class="text-sm text-on-surface-variant mt-0.5">Cloud Computing &amp; Data Engineering Track</p>
+</div>
+<span class="font-label text-xs text-on-surface-variant">2021</span>
+</div>
+</div>
+</section>
+<!-- 7. Contact Section -->
+<section class="py-16 border-t border-outline-variant" id="contact">
+<div class="space-y-6 max-w-xl">
+<div class="space-y-2">
+<h2 class="font-headline text-2xl sm:text-3xl font-semibold tracking-tight text-on-surface">Let's work together</h2>
+<p class="text-sm sm:text-base text-on-surface-variant">
+            Open to data engineering roles, analytics consulting, and interesting pipeline challenges.
+          </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-3">
+<a class="px-5 py-3 rounded-lg bg-tertiary-container text-on-tertiary-container font-medium text-sm hover:opacity-90 transition-all duration-150 active:scale-95 inline-flex items-center justify-center gap-2" href="mailto:bagas@example.com">
+<span class="material-symbols-outlined text-lg" data-icon="mail">mail</span>
+<span>Email me</span>
+</a>
+<a class="px-5 py-3 rounded-lg border border-outline-variant bg-surface-container-low text-on-surface font-medium text-sm hover:bg-surface-container transition-all duration-150 active:scale-95 inline-flex items-center justify-center gap-2" href="https://wa.me/6281234567890" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span>
+<span>WhatsApp</span>
+</a>
+</div>
+<div class="flex items-center gap-4 pt-2">
+<a aria-label="LinkedIn" class="p-2 rounded-lg border border-outline-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-200" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+</svg>
+</a>
+<a aria-label="GitHub" class="p-2 rounded-lg border border-outline-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-200" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+<path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd"></path>
+</svg>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- 8. Footer -->
+<footer class="w-full bg-background border-t border-outline-variant">
+<div class="max-w-5xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="text-sm font-label text-on-surface-variant">© 2025 Data Engineer &amp; Analyst. Built with Geist.</p>
+<div class="flex items-center gap-6 text-sm font-label">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-200" href="https://github.com" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-200" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-200" href="mailto:bagas@example.com">Email</a>
+</div>
+</div>
+</footer>
+<script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = themeToggle.querySelector('.material-symbols-outlined');
+    themeToggle.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+    });
+  </script>
+</body></html>
